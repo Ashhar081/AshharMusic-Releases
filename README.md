@@ -16,7 +16,7 @@
     </a>
   </p>
 
-  <img src="./assets/am_v13_banner.png" alt="AshharMusic v1.3 Release Banner" width="760" />
+  <img src="./assets/am_v14_banner.png" alt="AshharMusic v1.4 Release Banner" width="760" />
 </div>
 
 ---
@@ -29,7 +29,7 @@
 - **Spotify-Inspired Dark & Signature Theme:** Bespoke `#1ED760` Emerald & `#121212` Obsidian palette with AMOLED Dark & Material 3 dynamic color support.
 - **High-Quality Audio & EQ:** Seamless playback, AutoMix transitions, 10-band Parametric EQ, AutoEQ presets, and offline tracks saved cleanly under `Music/AshharMusic`.
 - **Real-Time Synced Lyrics & Translations:** Word-level & line-level synced lyrics with lyric share cards and multiple provider fallbacks.
-- **Live Jam Sessions:** Listen together with friends in real time using AshharMusic Jam.
+- **Live Jam Sessions:** Listen together with friends in real time using AshharMusic Jam — featuring Instagram/WhatsApp side-by-side chat, `@username` handles, circular profile avatars, photos, short videos, voice notes, shared song cards, and live room polls.
 - **Wrapped & Listening Stats:** Yearly **AshharMusic Wrapped** recap alongside detailed scrobbling & listening analytics.
 - **Bilingual Experience:** Full **English** and **Hindi (हिंदी)** UI localization.
 - **Automatic In-App Updates:** Check & install new signed releases directly via `Settings → Check for Updates`.
@@ -39,7 +39,7 @@
 ## Download AshharMusic (Android APK)
 
 - **Official Website:** [ashhar081.github.io/AshharMusic-Releases](https://ashhar081.github.io/AshharMusic-Releases/)
-- **Latest Signed APK (v1.3):** [Download AshharMusic-v1.3-release.apk](https://github.com/Ashhar081/AshharMusic-Releases/releases/download/v1.3/AshharMusic-v1.3-release.apk)
+- **Latest Signed APK (v1.4):** [Download AshharMusic-v1.4-release.apk](https://github.com/Ashhar081/AshharMusic-Releases/releases/download/v1.4/AshharMusic-v1.4-release.apk)
 - **All Releases:** [GitHub Releases](https://github.com/Ashhar081/AshharMusic-Releases/releases)
 - **Telegram Community:** [@Ashharmusic](https://t.me/Ashharmusic)
 
@@ -51,8 +51,8 @@ Every official APK release is cryptographically signed by Ashhar's release key:
 
 ```text
 Package     : com.Ashhar.music
-Latest      : v1.3 (versionCode 4)
-APK SHA-256 : cbea1dca33db01c53227051ff00a0c8b08c6d5f51dfbed47938e142e8409f68d
+Latest      : v1.4 (versionCode 5)
+APK SHA-256 : 4bb4f0bcb3957bec94bcf6c0ae15a522ae6a975138b1e1173142358bc2696e04
 Signer      : CN=Ashhar, OU=Mobile, O=AshharMusic, L=India, ST=India, C=IN
 Cert SHA256 : 85:B3:A8:A4:BA:3A:DB:7E:F6:4F:1D:45:DE:EE:BE:01:FE:E9:8B:17:59:6B:FD:D1:FA:50:82:FF:55:CB:C0:F7
 ```
