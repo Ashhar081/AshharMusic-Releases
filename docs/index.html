@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AshharMusic — Official Android Music Player App | Download APK (GitHub)</title>
+  <meta name="description" content="Download AshharMusic (com.Ashhar.music) — an Android music player crafted by Ashhar (India) featuring Obsidian & Emerald Spotify-style UI, Hi-Res audio, synced lyrics, Live Jam, and full English & Hindi support." />
+  <meta name="keywords" content="AshharMusic, AshharMusic github, AshharMusic APK, AshharMusic app download, com.Ashhar.music, Android music player, Ashhar, Telegram Ashharmusic" />
+  <meta name="author" content="Ashhar" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ashhar081.github.io/AshharMusic-Releases/" />
+  <link rel="icon" type="image/png" href="./assets/ashharmusic_logo.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AshharMusic — Official Android Music Player App" />
+  <meta property="og:description" content="Dark & Emerald UI, Hi-Res Audio, Real-Time Synced Lyrics, Live Jam & Auto Updates. Download signed APK v1.3." />
+  <meta property="og:url" content="https://ashhar081.github.io/AshharMusic-Releases/" />
+  <meta property="og:image" content="https://ashhar081.github.io/AshharMusic-Releases/assets/am_v13_banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AshharMusic — Official Android Music Player App" />
+  <meta name="twitter:description" content="Download AshharMusic v1.3 official signed APK from GitHub Releases or Telegram @Ashharmusic." />
+  <meta name="twitter:image" content="https://ashhar081.github.io/AshharMusic-Releases/assets/am_v13_banner.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AshharMusic",
+    "alternateName": "AshharMusic App",
+    "operatingSystem": "Android",
+    "applicationCategory": "MusicApplication",
+    "softwareVersion": "1.3",
+    "url": "https://ashhar081.github.io/AshharMusic-Releases/",
+    "downloadUrl": "https://github.com/Ashhar081/AshharMusic-Releases/releases/download/v1.3/AshharMusic-v1.3-release.apk",
+    "sameAs": [
+      "https://github.com/Ashhar081/AshharMusic-Releases",
+      "https://t.me/Ashharmusic"
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Ashhar",
+      "nationality": "IN"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0f0c;
+      --surface: #121814;
+      --surface-2: #18211b;
+      --emerald: #1ed760;
+      --emerald-dim: rgba(30, 215, 96, 0.14);
+      --border: rgba(30, 215, 96, 0.22);
+      --text: #f3f7f4;
+      --muted: #a6b7ac;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top left, rgba(30,215,96,0.12), transparent 42%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.06);
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+    .brand img { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--border); }
+    .brand span { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 12px; flex-wrap: wrap; }
+    .nav-links a {
+      color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.92rem;
+      padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,0.04);
+      transition: 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--text); background: var(--emerald-dim); }
+
+    .hero { padding: 44px 0 30px; display: grid; gap: 28px; grid-template-columns: 1.15fr 1fr; align-items: center; }
+    @media (max-width: 780px) { .hero { grid-template-columns: 1fr; padding-top: 28px; } }
+    .pill {
+      display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 700;
+      color: var(--emerald); background: var(--emerald-dim); border: 1px solid var(--border); margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(2.1rem, 4.5vw, 3.2rem); font-weight: 900; line-height: 1.12; letter-spacing: -0.03em; margin-bottom: 14px; }
+    .hero p { color: var(--muted); font-size: 1.05rem; margin-bottom: 24px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 0.96rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary { background: var(--emerald); color: #09110b; }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .banner-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px; overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+    }
+    .banner-card img { width: 100%; display: block; }
+
+    .section-title { margin: 40px 0 18px; font-size: 1.45rem; font-weight: 800; letter-spacing: -0.02em; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .card {
+      background: var(--surface); border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 18px; padding: 20px;
+    }
+    .card h3 { font-size: 1.04rem; color: var(--emerald); margin-bottom: 8px; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+
+    .verify-box {
+      margin-top: 32px; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 22px; overflow-x: auto;
+    }
+    .verify-box code {
+      display: block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85rem; color: #c7dfd0; white-space: pre-wrap; word-break: break-all;
+    }
+    footer {
+      margin-top: 48px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+      color: var(--muted); font-size: 0.88rem;
+    }
+    footer a { color: var(--emerald); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://ashhar081.github.io/AshharMusic-Releases/">
+        <img src="./assets/ashharmusic_logo.png" alt="AshharMusic AM Logo" />
+        <span>AshharMusic</span>
+      </a>
+      <nav class="nav-links">
+        <a href="https://github.com/Ashhar081/AshharMusic-Releases">GitHub Repo</a>
+        <a href="https://github.com/Ashhar081/AshharMusic-Releases/releases/latest">Releases</a>
+        <a href="https://t.me/Ashharmusic">Telegram @Ashharmusic</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="pill">OFFICIAL ANDROID RELEASE • v1.3</span>
+        <h1>AshharMusic</h1>
+        <p>
+          Developed by <strong>Ashhar</strong> (India). Experience high-quality music playback, real-time synced lyrics,
+          live collaborative Jam sessions, offline downloads, and a crisp Obsidian &amp; Emerald interface in English &amp; Hindi.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/Ashhar081/AshharMusic-Releases/releases/download/v1.3/AshharMusic-v1.3-release.apk">
+            Download APK (v1.3)
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/Ashhar081/AshharMusic-Releases">
+            View on GitHub
+          </a>
+          <a class="btn btn-secondary" href="https://t.me/Ashharmusic">
+            Join Telegram
+          </a>
+        </div>
+      </div>
+      <div class="banner-card">
+        <img src="./assets/am_v13_banner.png" alt="AshharMusic v1.3 Obsidian &amp; Emerald Release" />
+      </div>
+    </section>
+
+    <h2 class="section-title">Why AshharMusic?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Signature AM Design</h3>
+        <p>Spotify-inspired dark interface powered by Material 3 Expressive motion, AMOLED dark mode, and AshharMusic Signature Theme.</p>
+      </div>
+      <div class="card">
+        <h3>Hi-Res Audio &amp; EQ</h3>
+        <p>Bit-perfect USB DAC options, AutoMix crossfading transitions, 10-band Parametric EQ, and offline saving to Music/AshharMusic.</p>
+      </div>
+      <div class="card">
+        <h3>Synced Lyrics &amp; Wrapped</h3>
+        <p>Real-time word-by-word lyrics, shareable cards, and your personal yearly AshharMusic Wrapped recap.</p>
+      </div>
+      <div class="card">
+        <h3>Live Jam &amp; Auto Updates</h3>
+        <p>Listen together in real time with friends, Android Auto support, Discord Rich Presence, and built-in GitHub update checks.</p>
+      </div>
+    </div>
+
+    <div class="verify-box">
+      <h3 style="margin-bottom:10px;color:#1ed760;">Signed APK Verification</h3>
+      <code>Package ID  : com.Ashhar.music
+Version     : 1.3 (versionCode 4)
+APK SHA-256 : cbea1dca33db01c53227051ff00a0c8b08c6d5f51dfbed47938e142e8409f68d
+Signer      : CN=Ashhar, OU=Mobile, O=AshharMusic, L=India, ST=India, C=IN
+Cert SHA256 : 85:B3:A8:A4:BA:3A:DB:7E:F6:4F:1D:45:DE:EE:BE:01:FE:E9:8B:17:59:6B:FD:D1:FA:50:82:FF:55:CB:C0:F7</code>
+    </div>
+
+    <footer>
+      <span>© 2026 Ashhar • AshharMusic (India)</span>
+      <span>
+        <a href="https://github.com/Ashhar081/AshharMusic-Releases">GitHub Releases</a> ·
+        <a href="https://t.me/Ashharmusic">@Ashharmusic</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
