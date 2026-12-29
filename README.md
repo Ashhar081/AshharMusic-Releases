@@ -39,7 +39,7 @@
 ## Download AshharMusic (Android APK)
 
 - **Official Website:** [ashhar081.github.io/AshharMusic-Releases](https://ashhar081.github.io/AshharMusic-Releases/)
-- **Latest Signed APK (v1.9):** [Download AshharMusic-v1.9-release.apk](https://github.com/Ashhar081/AshharMusic-Releases/releases/download/v1.9/AshharMusic-v1.9-release.apk)
+- **Latest Signed APK (v2.0):** [Download AshharMusic-v2.0-release.apk](https://github.com/Ashhar081/AshharMusic-Releases/releases/download/v2.0/AshharMusic-v2.0-release.apk)
 - **All Releases:** [GitHub Releases](https://github.com/Ashhar081/AshharMusic-Releases/releases)
 - **Telegram Community:** [@Ashharmusic](https://t.me/Ashharmusic)
 
@@ -51,8 +51,8 @@ Every official APK release is cryptographically signed by Ashhar's release key:
 
 ```text
 Package     : com.Ashhar.music
-Latest      : v1.9 (versionCode 10)
-APK SHA-256 : c11aefc57442af2f5d4690796e0b9c825b4468eb945eab54cb4e91647f49dca1
+Latest      : v2.0 (versionCode 11)
+APK SHA-256 : d3c30014759de8f45cc9fc4c8b54f31bcbb30a9d442907249eca5f2fac80540d
 Signer      : CN=Ashhar, OU=Mobile, O=AshharMusic, L=India, ST=India, C=IN
 Cert SHA256 : 85:B3:A8:A4:BA:3A:DB:7E:F6:4F:1D:45:DE:EE:BE:01:FE:E9:8B:17:59:6B:FD:D1:FA:50:82:FF:55:CB:C0:F7
 ```
