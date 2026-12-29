@@ -39,6 +39,7 @@
 ## Download AshharMusic (Android APK)
 
 - **Official Website:** [ashhar081.github.io/AshharMusic-Releases](https://ashhar081.github.io/AshharMusic-Releases/)
+- **Web, Desktop & iPhone Safari App:** [ashhar081.github.io/AshharMusic-Web](https://ashhar081.github.io/AshharMusic-Web/)
 - **Latest Signed APK (v2.0):** [Download AshharMusic-v2.0-release.apk](https://github.com/Ashhar081/AshharMusic-Releases/releases/download/v2.0/AshharMusic-v2.0-release.apk)
 - **All Releases:** [GitHub Releases](https://github.com/Ashhar081/AshharMusic-Releases/releases)
 - **Telegram Community:** [@Ashharmusic](https://t.me/Ashharmusic)
