@@ -40,7 +40,7 @@
 
 - **Official Website:** [ashhar081.github.io/AshharMusic-Releases](https://ashhar081.github.io/AshharMusic-Releases/)
 - **Web, Desktop & iPhone Safari App:** [ashhar081.github.io/AshharMusic-Web](https://ashhar081.github.io/AshharMusic-Web/)
-- **Latest Signed APK (v2.0):** [Download AshharMusic-v2.0-release.apk](https://github.com/Ashhar081/AshharMusic-Releases/releases/download/v2.0/AshharMusic-v2.0-release.apk)
+- **Latest Signed APK (v2.1):** [Download AshharMusic-v2.1-release.apk](https://github.com/Ashhar081/AshharMusic-Releases/releases/download/v2.1/AshharMusic-v2.1-release.apk)
 - **All Releases:** [GitHub Releases](https://github.com/Ashhar081/AshharMusic-Releases/releases)
 - **Telegram Community:** [@Ashharmusic](https://t.me/Ashharmusic)
 
@@ -52,8 +52,8 @@ Every official APK release is cryptographically signed by Ashhar's release key:
 
 ```text
 Package     : com.Ashhar.music
-Latest      : v2.0 (versionCode 11)
-APK SHA-256 : d3c30014759de8f45cc9fc4c8b54f31bcbb30a9d442907249eca5f2fac80540d
+Latest      : v2.1 (versionCode 12)
+APK SHA-256 : 6542b81de070b754c7a1a8c3b7547471f170257e6bac3bf5515aeef1c58a4185
 Signer      : CN=Ashhar, OU=Mobile, O=AshharMusic, L=India, ST=India, C=IN
 Cert SHA256 : 85:B3:A8:A4:BA:3A:DB:7E:F6:4F:1D:45:DE:EE:BE:01:FE:E9:8B:17:59:6B:FD:D1:FA:50:82:FF:55:CB:C0:F7
 ```
